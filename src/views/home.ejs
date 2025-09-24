@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <title>htmx + Alpine Test</title>
+      <link href="/main.css" rel="stylesheet" />
+      <script src="/js/htmx.min.js" defer></script>
+   </head>
+   <body class="p-6">
+      <h1 class="text-2xl font-bold">Hello, world!</h1>
+
+      <button class="" hx-get="/message" hx-target="#result" hx-swap="innerHTML">
+         htmx call!
+         <span class="htmx-indicator">loading...</span>
+      </button>
+
+      <!-- The result will be inserted here -->
+      <div id="result" class="mt-4 p-4 border border-gray-300">
+         Result will appear here...
+      </div>
+   </body>
+</html>
